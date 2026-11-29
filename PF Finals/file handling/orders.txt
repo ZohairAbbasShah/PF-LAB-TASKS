@@ -1,0 +1,3 @@
+101 Burger 2 450
+102 Pizza 1 1200
+103 Sandwich 3 350
