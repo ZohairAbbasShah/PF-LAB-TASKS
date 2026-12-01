@@ -1,19 +1,16 @@
 #include <stdio.h>
 #include <string.h>
 
-/* Recursive: walks through the string one character at a time.
-   current = length of the streak at this point
-   best    = longest streak seen so far */
 int longest(char s[], char ch, int pos, int current, int best) {
-    if (s[pos] == '\0')                 /* base case: end of string */
+    if (s[pos] == '\0')               
         return best;
 
     if (s[pos] == ch) {
-        current++;                      /* streak continues */
+        current++;                      
         if (current > best)
             best = current;
     } else {
-        current = 0;                    /* streak broken */
+        current = 0;                    
     }
     return longest(s, ch, pos + 1, current, best);
 }
@@ -35,7 +32,7 @@ int main() {
             printf("Enter a value between 1 and 30\n");
     } while (d < 1 || d > 30);
 
-    char att[20][31];                   /* 30 characters + '\0' */
+    char att[20][31];                   
 
     for (int i = 0; i < n; i++) {
         do {
