@@ -3,7 +3,7 @@
 #include<string.h>
 
 void lower(char feedback[]){
-       for(int j=0;feedback[j]!=0;j++){
+       for(int j=0;feedback[j]!='\0';j++){
          feedback[j]=tolower((unsigned char) feedback[j]);
         }
 }
